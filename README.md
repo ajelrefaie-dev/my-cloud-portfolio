@@ -15,3 +15,11 @@ Responsive personal portfolio built with HTML, CSS, and JavaScript. Includes CSS
 
 ## Verify before publishing
 Email and GitHub profile are filled with the details supplied for this site. Replace the generic LinkedIn URL with the exact profile URL, or remove that link.
+Project Documentation
+
+- "System Architecture" (architecture.md): Overview of the portfolio structure and deployment.
+- "Cost and Cleanup" (cost-and-cleanup.md): Hosting cost information and cleanup notes.
+
+Project Status
+
+The portfolio source files and documentation are maintained in this repository. The website is published using GitHub Pages.
